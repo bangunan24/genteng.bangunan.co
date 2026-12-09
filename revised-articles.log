@@ -604,3 +604,7 @@ FAILED,/jual-genteng-kermaik-beton-di-windusari-terdekat/,"broken placeholders: 
 SUCCESS,/jual-genteng-kermaik-beton-di-wonogiri-terdekat/,"revised"
 SUCCESS,/jual-genteng-kermaik-beton-di-wonosari-terdekat/,"revised"
 SUCCESS,/jual-genteng-kermaik-beton-di-yogyakarta-terdekat/,"revised"
+SUCCESS,/jual-genteng-kermaik-beton-di-tegalwaru-karawang-terdekat/,"revised"
+SUCCESS,/jual-genteng-kermaik-beton-di-trenggalek-terdekat/,"revised"
+SUCCESS,/jual-genteng-kermaik-beton-di-trucuk-terdekat/,"revised"
+FAILED,/jual-genteng-kermaik-beton-di-windusari-terdekat/,"broken placeholders: Placeholder 3 appears 6x in AI output (should appear exactly 1x)"
