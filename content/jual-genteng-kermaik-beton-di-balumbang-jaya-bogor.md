@@ -1,7 +1,7 @@
 ---
 title: Jual Genteng Kermaik & Beton di Balumbang Jaya Bogor
 date: '2026-05-01'
-lastmod: "2026-10-20"
+lastmod: "2026-12-10"
 categories:
   - harga
 description: >-
@@ -31,7 +31,7 @@ Genteng aspal dikenal karena fleksibilitas dan ketahanannya terhadap api. Terbua
 
 ### \- Harga Genteng Kermaik & Beton di Balumbang Jaya Bogor
 
-Genteng keramik menawarkan berbagai pilihan warna dan desain yang unik, cocok untuk Anda yang ingin menciptakan tampilan atap yang menarik dan personal.
+Genteng keramik menawarkan berbagai pilihan warna dan desain yang unik, cocok untuk Anda yang ingin menciptakan tampilan atap yang menarik dan [personal](/jual-genteng-kermaik-beton-di-bojongkerta-bogor/).
 
 ### \- Harga Genteng Kaca
 
