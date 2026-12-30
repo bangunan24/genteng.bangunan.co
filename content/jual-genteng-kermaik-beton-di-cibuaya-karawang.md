@@ -1,7 +1,7 @@
 ---
 title: Jual Genteng Kermaik & Beton di Cibuaya Karawang
 date: '2026-06-01'
-lastmod: "2026-10-28"
+lastmod: "2026-12-30"
 categories:
   - harga
 description: >-
@@ -23,7 +23,7 @@ Untuk membantu Anda merencanakan anggaran, berikut adalah informasi mengenai har
 
 ### - Harga Genteng Metal di Toko Genteng Kermaik & Beton di Cibuaya Karawang
 
-Genteng metal merupakan pilihan populer karena ringan, mudah dipasang, dan menawarkan tampilan modern. Jenis ini sering digunakan pada desain rumah minimalis dan memberikan kesan elegan. Anda dapat menemukan beragam desain dan warna yang menarik. Silakan merujuk ke tabel harga untuk informasi lebih lanjut.
+Genteng metal merupakan pilihan populer karena ringan, mudah dipasang, dan menawarkan tampilan modern. Jenis ini sering digunakan pada desain rumah minimalis dan memberikan kesan elegan. Anda dapat menemukan beragam [desain dan warna yang menarik](/jual-genteng-kermaik-beton-di-ciampel-karawang/). Silakan merujuk ke tabel harga untuk informasi lebih lanjut.
 
 ### - Harga Genteng Aspal di Toko Genteng Kermaik & Beton di Cibuaya Karawang
 
